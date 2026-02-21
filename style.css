@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    background: #1a1a1a;
+    color: #fafafa;
+}
+main{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    /* flex-wrap: wrap; */
+    padding-inline: 50px;
+}
+main #divider{
+    height: 100%;
+    border-left: 5px solid red;
+}
+main #rgb-container, #hex-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+main #rgb-color-container, #hex-color-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    font-weight: 600;
+    width: 400px;
+    height: 400px;
+    background-color: rgb(51, 90, 168);
+    border-radius: 10px;
+    border: 5px solid white;
+    font-size: 2rem;
+}
+
+
+
+main button{
+    padding: 10px 30px;
+    background-color: rgb(123, 7, 7);
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease-in;
+    border: none;
+    border-radius: 10px;
+    font-size: 2rem;
+}
+main button:active{
+    scale: 0.95;
+    background-color: red;
+}
+
+@media (max-width: 430px) {
+    main {
+        flex-direction: column;
+        gap: 100px;
+        padding: 40px;
+    }
+
+    main #divider{
+        display: none;
+    }
+
+    main #rgb-color-container, #hex-color-container{
+        width: 270px;
+        height: 270px;
+        font-size: 1.5rem;
+    }
+
+    main button{
+        font-size: 1.5rem;
+        padding: 8px 20px;
+    }
+ }
